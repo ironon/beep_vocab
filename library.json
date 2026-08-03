@@ -1,0 +1,7 @@
+{
+  "name": "beep_vocab",
+  "version": "1.0.0",
+  "description": "Impulse shared buzzer vocabulary — every sound the watch and the anchor can make, defined once so the two devices' patterns are designed against each other and cannot drift apart. Includes a small non-blocking pattern player.",
+  "frameworks": ["arduino"],
+  "platforms": ["espressif32"]
+}
